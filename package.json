@@ -1,0 +1,25 @@
+{
+  "name": "pulseboard",
+  "version": "1.0.0",
+  "description": "PulseBoard - Real-Time Collaborative Operations Platform backend, built on Redis",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "scheduler": "node src/scheduler.js",
+    "test:smoke": "bash tests/smoke.sh"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
